@@ -3,6 +3,8 @@
 A desktop photo editor built with **Fyne** (UI) and **govips** (libvips bindings)
 for fast, high-quality image processing.
 
+![Aperture UI](ui.png)
+
 ## Features
 
 - Non-destructive live adjustments: brightness, contrast, saturation, blur, sharpen, grayscale
