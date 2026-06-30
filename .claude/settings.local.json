@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod *)",
+      "Bash(go build *)",
+      "Read(//opt/homebrew/**)",
+      "Read(//opt/homebrew/opt/**)",
+      "Bash(brew install *)",
+      "Bash(pkg-config --exists vips)",
+      "Bash(pkg-config --cflags vips)",
+      "Bash(go vet *)"
+    ]
+  }
+}

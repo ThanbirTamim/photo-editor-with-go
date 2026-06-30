@@ -1,0 +1,18 @@
+# Binaries
+/bin/
+/dist/
+*.exe
+*.out
+
+# Go
+*.test
+*.prof
+vendor/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# App output
+/test/test_images/*-edited.*
